@@ -69,4 +69,4 @@ model:
     cond_stage_config:
       target: ldm.modules.encoders.modules.FrozenCLIPEmbedder
       params:
-        version: E:/paper/image/mas_GRDH-main/models/clip-vit-large-patch14
+        version: E:/Pycharm/model/clip-vit-large-patch14
